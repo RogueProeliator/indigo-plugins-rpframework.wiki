@@ -1,0 +1,1 @@
+Developing a plugin using the framework requires thinking slightly different than starting from scratch; it isn't harder, just a slightly different approach! The easiest thing for many people to do is follow along with an example project, which you may find INSERT LINK HERE.
