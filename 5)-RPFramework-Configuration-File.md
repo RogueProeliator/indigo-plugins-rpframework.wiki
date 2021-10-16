@@ -1,0 +1,3 @@
+You configure many of the options and behaviors of the framework using the RPFrameworkConfiguration.xml file. If you are using a standard device type such as a device that uses a JSON web service then you may be able to completely configure the device without writing a line of code!
+
+Below is a brief overview of the major sections; the Wiki pages provide more details and a sample configuration file is available in the *docs* folder of this repository.
