@@ -1,4 +1,3 @@
-# Introduction
 This project aims to create a reusable framework/library of code that speeds the development (and reduces the maintenance) of plugins for Indigo Domo's home automation platform. It attempts to guide the developer into best-practices for key elements of the plugin such as:
 - Execution of long-running actions on background threads
 - Queued action/messaging system to handle multiple simultaneous incoming requests
