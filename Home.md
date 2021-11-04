@@ -3,3 +3,7 @@ This project aims to create a reusable framework/library of code that speeds the
 - Execution of long-running actions on background threads
 - Queued action/messaging system to handle multiple simultaneous incoming requests
 - Configuring redundant handlers via configuration files instead of boilerplate code
+
+# Requirements
+- Indigo 2021.1+
+- Python 2.7+
